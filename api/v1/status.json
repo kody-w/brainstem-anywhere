@@ -1,7 +1,7 @@
 {
   "schema": "brainstem-anywhere-status/1.0",
-  "generated_at": "2026-11-27T03:10:08Z",
+  "generated_at": "2026-12-03T07:43:41Z",
   "ok": true,
-  "latest": "685e0ec68df9",
-  "brainstem_version": "0.6.16"
+  "latest": "67d19cf3a750",
+  "brainstem_version": "0.6.17"
 }

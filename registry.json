@@ -1,14 +1,31 @@
 {
   "schema": "brainstem-anywhere-registry/1.0",
-  "generated": "2026-11-27T03:10:08Z",
+  "generated": "2026-12-03T07:43:41Z",
   "pages_base": "https://kody-w.github.io/brainstem-anywhere",
   "raw_base": "https://raw.githubusercontent.com/kody-w/brainstem-anywhere/main",
   "summary": {
-    "latest": "685e0ec68df9",
-    "versions": 3,
-    "brainstem_version": "0.6.16"
+    "latest": "67d19cf3a750",
+    "versions": 4,
+    "brainstem_version": "0.6.17"
   },
   "entries": [
+    {
+      "name": "brainstem",
+      "path": "versions/brainstem/67d19cf3a750.py",
+      "sha256": "67d19cf3a750d4b993bcf6b9645c2d394e42d9acbaf672046ba892ddd2b255e3",
+      "sha8": "67d19cf3a750",
+      "size": 256748,
+      "brainstem_version": "0.6.17",
+      "agents": [
+        "context_memory_agent",
+        "hacker_news_agent",
+        "manage_memory_agent"
+      ],
+      "grail_commit": "c0dee4bef52a60acee614d3f34994f97966e22e6",
+      "brainfreeze_commit": "db9745fb7e7e0b08773f240a5231f32feebc88f7",
+      "input_sha256": "1464d7da2dd70b0f6cf773060fbe8322175ea9eaf2d3a928912c85048165ff47",
+      "built_at": "2026-12-03T07:43:41Z"
+    },
     {
       "name": "brainstem",
       "path": "versions/brainstem/685e0ec68df9.py",
